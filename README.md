@@ -5,7 +5,7 @@ A modern, responsive landing page for VyomGarud - a military-grade UAV/drone sys
 
 ## 🚀 Live Demo
 
-[View Live Demo](#) *((https://vercel.com/playdead18s-projects/vyom-garud-landing))*
+[View Live Demo](#) *((https://vercel.com/kk-projects/vyom-garud-landing))*
 
 
 ## ✨ Features
